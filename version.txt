@@ -1,2 +1,2 @@
-4.1
-https://github.com/Renfurr/Dead-by-Daylight-Utility/releases/download/v4.1/DBD.Utility.exe
+4.2
+https://github.com/Renfurr/Dead-by-Daylight-Utility/releases/download/v4.2/DBD.Utility.exe
